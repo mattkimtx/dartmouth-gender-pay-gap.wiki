@@ -8,7 +8,7 @@ My goal for this project is to use this dataset to better understand which job t
 ***
 
 ### Questions
-1. What level of education has on average the highest gender pay gap?
+1. How much does education impact the gender pay gap? Which level of education has the largest gender pay gap?
 2. Does seniority have a greater effect on overall pay for men or women?
-3. Does the proportions of men and women affect the gender pay gap? (EX: high proportion of men = higher gender pay gap).
-4. Which careers experience the highest gender pay gap?
+3. Is the performance evaluation skewed? If so, does it impact the gender pay gap?
+4. Which careers experience the largest gender pay gap?
