@@ -10,7 +10,7 @@ The features of this dataset include the following:
 1. Performance Evaluation Score (1 to 5)
 1. Level of Education
 1. Department
-1. Seniority (number of years worked, 1-5)
+1. Seniority (number of years worked, 1 to 5)
 1. Annual Base Pay ($)
 1. Annual Bonus Pay ($)
 
