@@ -6,7 +6,8 @@ This page is where I document how I plan to build my database to analyze the gen
 1. First, I am planning to edit my data beforehand on google sheets to quickly scan the data and make sure there are not any cells that are unfilled and make everything lowercase for easier querying. I will also try to organize the columns by gender to try and count how many cells are male and female.
 
 2. I will then import my data by using the table import wizard and then perform a few quick select statements listed below.
-- Select all of the rows
+
+> - Select all of the rows
 - count the number of rows (compare to google sheet)
 - Check for duplicates
 
