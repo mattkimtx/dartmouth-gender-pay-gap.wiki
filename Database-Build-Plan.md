@@ -7,28 +7,28 @@ This page is where I document how I plan to build my database to analyze the gen
 
 2. I will then import my data by using the table import wizard and then perform a few quick select statements listed below.
 
-> - Select all of the rows
-- > count the number of rows (compare to google sheet)
-> - Check for duplicates
+> Select all of the rows
+> count the number of rows (compare to google sheet)
+> Check for duplicates
 
-> - Select all attributes with null values
-> - identify which employee id has null values and evaluate
+> Select all attributes with null values
+> identify which employee id has null values and evaluate
 
-> - Select all male employees and count
-> - Select all female employees and count
+> Select all male employees and count
+> Select all female employees and count
 
 3. Now that I have imported the data into a table, I will now use select statements to insert the data into the ERD diagram I have created.
-- > Select job name, department name, gender, and age
-> - insert into Employee table
+> Select job name, department name, gender, and age
+> insert into Employee table
 
-> - Select Education, Performance Score, and Seniority
-> - Insert into the Qualities table
-> - If duplicate do not add
+> Select Education, Performance Score, and Seniority
+> Insert into the Qualities table
+> If duplicate do not add
 
-> - Select base pay, bonus
-> - Insert into the Salary table
+> Select base pay, bonus
+> Insert into the Salary table
 
-> - Use the first imported table to match Quality IDs and Salary IDs to the Employee table.
+> Use the first imported table to match Quality IDs and Salary IDs to the Employee table.
 
-> - Select all
-> - make sure no ID field is left Null.
+> Select all
+> make sure no ID field is left Null.
