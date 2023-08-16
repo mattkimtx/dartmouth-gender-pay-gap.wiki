@@ -1,6 +1,6 @@
 # Rundown: Implementing the Schema
 
-### I have uploaded my SQL script to implement my schema. You can view it at this link! ``
+### View my SQL script implementing the schema here! -> [CLICK ME](https://github.com/mattkimtx/gender_pay_gap/blob/main/Implementing%20Schema/schema_implementation.sql)
 
 ### Here are pictures of my implemented schema through MySQLWorkbench.
 
