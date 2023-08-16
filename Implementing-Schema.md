@@ -6,7 +6,7 @@
 
 _Screenshot of the tables from the left side toolbar_
 
-* ![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Implementing%20Schema/Schema_toolbar_left.png)
+*** ![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Implementing%20Schema/Schema_toolbar_left.png)
 
 
 ### Analysis and Troubleshooting
