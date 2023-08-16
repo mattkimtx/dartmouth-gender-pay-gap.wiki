@@ -1,4 +1,4 @@
-# Welcome to my wiki! 
+# Welcome to My Wiki! 
 ### Analyzing the Gender Pay Gap
 
 In my Computer Science class "CS61: Database Systems," I am creating a project to analyze the gender pay gap using a dataset from Glassdoor that I sourced from Kaggle (link: https://www.kaggle.com/datasets/nilimajauhari/glassdoor-analyze-gender-pay-gap?resource=download).
