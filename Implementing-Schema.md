@@ -4,7 +4,8 @@
 
 ### Here are pictures of my implemented schema through MySQLWorkbench.
 
-// Screenshot of the tables from the left side toolbar.
+-Screenshot of the tables from the left side toolbar.-
+
 ![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Implementing%20Schema/Schema_toolbar_left.png)
 
 ### Analysis and Troubleshooting
