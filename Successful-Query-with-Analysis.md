@@ -10,15 +10,19 @@ Here is my SLQ file with the Query! -> [CLICK ME](https://github.com/mattkimtx/g
 ### Pictures of Successful Query
 ***
 Top 5 Money Making Men Query
+
 ![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Importing_Database/Query/Top_5_Men.png)
 ***
 Top 5 Money Making Women Query
+
 ![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Importing_Database/Query/Top_5_Women.png)
 ***
 Top 5 Money Making Men Table
+
 ![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Importing_Database/Query/Top_5_Men_Table.png)
 ***
 Top 5 Money Making Women Table
+
 ![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Importing_Database/Query/Top_5_Women_Table.png)
 ***
 
