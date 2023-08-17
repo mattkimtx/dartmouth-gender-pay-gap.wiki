@@ -28,3 +28,4 @@ Top 5 Money Making Women Table
 
 ### Comments
 - I did not expect there to be such a significant difference between men and women in terms of the highest amount of money they make, but a difference of $15k between the top male money-maker and the top female money-maker is quite significant.
+- I also calculated the average salary for the top 5 men and women. The average salary for the top 5 men was $174,372, and the salary for the top 5 women was $158,877. The top 5 men earned almost 10% more money on average than women, which is pretty shocking.
