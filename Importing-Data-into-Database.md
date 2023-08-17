@@ -12,13 +12,19 @@ I am focusing on how I imported the data from the gender pay gap .csv file into 
 - In order to break my table _gender_pay_gap.`glassdoor gender pay gap`_ down into the ERD that I created in milestone 2, I used 3 different queries to populate the tables Salary, Qualities, and Employee.
 
 Here is my insert statement for the Salary table.
+
+***
 ![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Importing_Database/Picture_Employee_Insert.png)
 
 Here is my insert statement for the Qualities table.
+
+***
 ![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Importing_Database/Qualities_Insert.png)
 
 Lastly, here is my insert statement for the Employee table.
-![Lastly, here is my insert statement for the Employee table](https://github.com/mattkimtx/gender_pay_gap/blob/main/Importing_Database/Salary_Insert.png)
+
+***
+![](https://github.com/mattkimtx/gender_pay_gap/blob/main/Importing_Database/Salary_Insert.png)
 
 **PART 4**: Cleaning Up Data
  text
