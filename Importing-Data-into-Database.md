@@ -3,7 +3,7 @@ I am focusing on how I imported the data from the gender pay gap .csv file into 
 
 ### Importing Data: Methods and Thoughts Processes
 **PART 1**: Preparing Data
-- text
+- I have prepared my data by visually scrolling through the data in an Excel sheet, and I performed in that Excel sheet a search to find any empty cells.
 
 **PART 2**: Importing to MySQLWorkbench
 - text
