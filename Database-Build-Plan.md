@@ -1,4 +1,4 @@
-### Info
+# General Info About Page
 This page is where I document how I plan to build my database to analyze the gender pay gap. Here, I plan to detail my ideas for creating tables, editing the data before importing, importing the data, and checking for errors after importing. These ideas will be written down in both pseudocode and paragraph form.
 
 ### Designing the Databasehttps://github.com/mattkimtx/gender_pay_gap/wiki/_new
